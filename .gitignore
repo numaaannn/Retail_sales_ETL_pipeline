@@ -6,3 +6,7 @@ __pycache__/
 # Generated database and logs
 data/processed/*.db
 logs/*.log
+
+# Temporary Kaggle download artifacts
+data/raw/supermarket-sales.zip
+data/raw/supermarket-sales-download/
