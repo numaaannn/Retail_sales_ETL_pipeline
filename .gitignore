@@ -11,3 +11,7 @@ logs/*.log
 data/raw/supermarket-sales.zip
 data/raw/supermarket-sales-download/
 data/processed/*.csv
+
+# Keep the project outputs available in the repository
+!data/processed/retail_sales_clean.csv
+!data/processed/retail_sales.db
