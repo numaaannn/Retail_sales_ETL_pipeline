@@ -10,3 +10,4 @@ logs/*.log
 # Temporary Kaggle download artifacts
 data/raw/supermarket-sales.zip
 data/raw/supermarket-sales-download/
+data/processed/*.csv
